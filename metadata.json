@@ -1,0 +1,6 @@
+{
+  "name": "Ayo Berhitung",
+  "description": "Aplikasi game edukasi berhitung interaktif 3D untuk anak-anak dengan berbagai pilihan level, suara narasi, dan papan juara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
